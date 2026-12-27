@@ -2,17 +2,19 @@
 
 網站：[chiarubi-728.github.io](https://chiarubi-728.github.io/)
 
-個人專案首頁整合卡蒂狗・風速狗圖鑑、App 與 PSN Game Catalog。App 先保留卡片與「尚未開放」停用按鈕，之後再提供使用或下載入口。
+個人專案首頁整合卡蒂狗・風速狗圖鑑、DogHouse、PSN Game Catalog、旅行口袋及 Pawprint。兩款 Android App 僅提供功能介紹，不開放下載或原始碼。
 
 ## 專案入口
 
 - [卡蒂狗・風速狗圖鑑](https://chiarubi-728.github.io/PTCG-Growlithe-Catalog/)
-- App：先顯示不可點擊的「尚未開放」按鈕，之後再提供公開使用或下載網址。
+- [DogHouse 功能介紹](https://chiarubi-728.github.io/doghouse.html)（僅展示）
 - [PSN Game Catalog](https://chiarubi-728.github.io/PSN_Game_Catalog/)
+- [旅行口袋｜提示詞產生器](https://travel-pocket-prompt-builder.largebag9.chatgpt.site/)
+- [Pawprint 功能介紹](https://chiarubi-728.github.io/pawprint.html)（僅展示）
 
 ## 政策與 OAuth
 
-總站 privacy.html 與 terms.html 分別說明首頁、圖鑑及 PSN Game Catalog，App 仍是停用入口。首頁只顯示資料用途摘要；PSN 的詳細資料揭露完整收錄於總站政策，原遊戲庫專屬政策頁保留。Google 資料用途明確限定 PSN Game Catalog。
+總站 privacy.html 與 terms.html 說明首頁、專案公開範圍、圖鑑及 PSN Game Catalog。Android App 頁面僅功能展示；旅行口袋為獨立工具。首頁只顯示資料用途摘要；PSN 的詳細資料揭露完整收錄於總站政策，原遊戲庫專屬政策頁保留。Google 資料用途明確限定 PSN Game Catalog。
 
 - [總站隱私權政策](https://chiarubi-728.github.io/privacy.html)
 - [總站使用條款](https://chiarubi-728.github.io/terms.html)
@@ -28,7 +30,7 @@ Google 品牌設定若使用總站首頁，隱私權政策可填 https://chiarub
 
 ## 視覺風格
 
-米色背景、淺橘按鈕與深棕文字；採較大的留白、細邊框及專案卡片。參考圖鑑的暖色感，但不沿用圖鑑的列表與操作介面。各專案分別以暖橘、灰綠、灰藍作小範圍點綴。
+米色背景、淺橘按鈕與深棕文字；採較大的留白、細邊框及專案卡片。參考圖鑑的暖色感，但不沿用圖鑑的列表與操作介面。各專案分別以暖橘、灰綠、灰藍或低飽和藍綠作小範圍點綴。
 
 ## 維護與發布
 
